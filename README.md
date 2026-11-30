@@ -6,7 +6,7 @@
 
 | 기간 | 프로젝트 | 역할 | 결과 |
 |---|---|---|---|
-| 2026-11 | [Brother 프린터 설명서 RAG 리그](projects/brother-rag-league/README.md) | 4인 팀 · 평가·재현·통합 | FINAL 평가 만점, 리그 누적 2위 |
+| 2026-11 | [Brother 프린터 설명서 RAG 리그](projects/brother-rag-league/README.md) | 4인 팀 · 첫 뼈대 구축, 평가·재현·통합 | FINAL 평가 만점, 리그 누적 2위 |
 
 ## 작성 원칙
 
